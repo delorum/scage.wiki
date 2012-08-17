@@ -1,4 +1,4 @@
-Below are example games and tech demos created with Scage.
+Below are example games and tech demos created with Scage. You can run any of this games using the link "Launch Demo" in the footer of each game. Demos are in format of Java Webstart (jnlp launch files), so only Java is required to run them.
 
 ###Tetris
 
@@ -89,3 +89,23 @@ A very simple clone of Classic Pong (of its realization in [Nicol Examples](http
 ![Pong Screenshot](https://github.com/dunnololda/scage-projects/raw/master/pong/pong.png)
 
 [Launch Demo](http://fzeulf.netris.ru/bor/pong/run.jnlp)
+
+###Space War
+
+A game about conquering planets with starships to rule the entire universe!
+
+[Source Code](https://github.com/dunnololda/scage-projects/blob/master/spacewar/src/main/scala/net/scageprojects/spacewar/SpaceWar.scala)
+
+![SpaceWar Screenshot](http://dl.dropbox.com/u/11297078/public_pics/spacewar2.png)
+
+[Launch Demo](http://fzeulf.netris.ru/bor/spacewar/run.jnlp)
+
+### Stalingrad Defence
+
+Very simple Tower Defence game. Place towers with the left mouse button and delete them with the right. Enemies are going from the top to the bottom and they use a pathfinding algorithm to avoid towers.
+
+[Source Code](https://github.com/dunnololda/scage-projects/blob/master/td/src/main/scala/net/scageprojects/td/stalingrad/StalingradDefence.scala)
+
+![Stalingrad Defence Screenshot](http://dl.dropbox.com/u/11297078/public_pics/td2.png)
+
+[Launch Demo](http://fzeulf.netris.ru/bor/td/run.jnlp)
