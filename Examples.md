@@ -70,6 +70,15 @@ The texture handling example. Control a plane against very simple AI bot. Fly wi
 
 [Launch Demo](http://fzeulf.netris.ru/bor/jetflight/run.jnlp)
 
+###Net Flight: A Network Game Example
+
+This is a modification of the game above to support multiple players to play on one server. Players can control their planes with right and left arrow keys and shoot with left ctrl key. There are health bars on the field which increase player's health when player grab them. When player dies he respawns in a random position.
+
+[Server-side Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/netflight/NetFlight.scala)
+[Client-side Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/netflight/NetFlightClient.scala)
+
+![NetFlight Client Screenshot](http://dl.dropbox.com/u/11297078/public_pics/netflight-client.png)
+
 ###Blases
 
 Shoot bubbles to reach the finish point. The game demonstrates i18n, resolution changing, one way to create game interfaces and some other things.
