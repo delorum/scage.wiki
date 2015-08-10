@@ -26,7 +26,7 @@ So the program will print "Hello World" to the stdout indefinitely. It will prin
 
 This is done by the "smart" game loop. It counts times the actions are executed and all the remains of a second will go to rendering. So rendering will go with any fps, game logic - with 63 fps. If your machine is week, the loop tries to drop rendering fps but keep the game logic fps. Only if rendering decreased to 5 fps, game logic will decreased too.
 
-Optional pos argument - position of your action in the actions queue (similar for preinits, inits, clear, dispose, render, interface). This is particularly helpful if you need for example render your main hero sprite above the level floor sprites and above the blood and corpses sprites - you just give "pos = 1" (default pos is 0) to its render function and no matter from where you call it.
+Optional pos argument - position of your action in the actions queue (similar for preinits, inits, clear, dispose, render, interface). Bigger pos - farther from the start of the queue. This is particularly helpful if you need for example render your main hero sprite above the level floor sprites and above the blood and corpses sprites - you just give "pos = 1" (default pos is 0) to its render function and no matter from where you call it.
 
 Here is the short description of the operation queues:
 
@@ -34,15 +34,18 @@ preinit - will be executed only once, when the screen is started.
 
 init - will be executed every time when the screen is started (it can be restarted again using the restart() method)
 
-action - your game logic, 63 times per second. or with client-defined fixed period of times if you use actionStaticPeriod/actionDynamicPeriod. Also there are actionOnPause, actionIgnorePause to handle the "pause" state (enter or leave it using pause(), pauseOff() switchPause() methods). Simple actions will not execute in this state. 
+action - your game logic, 63 times per second. or with client-defined fixed period of time if you use actionStaticPeriod/actionDynamicPeriod. Also there are actionOnPause, actionIgnorePause to handle the "pause" state (enter or leave it using pause(), pauseOff() switchPause() methods). Simple actions will not execute in this state (actionOnPause, actionIgnorePause will). 
 
-render - opengl render functions, which are applied after "set center and scale" functions. All basic rendering is done by this functions and you have a convinient way to zoom and move the point of view.
-interface - opengl render functions, which are ignore "set center and scale" functions. This is used to write your character HP at the low-left corner and stuff like that.
+render - opengl render functions, which are applied after the "set center and scale" functions (methods center(), windowCenter(), globalScale()). All basic rendering is done by this functions and you have a convinient way to zoom and move the point of view. For example you can set:
+center = your_hero.coord
+and your character will always be in the center of the window and everything will be rendered relative to his position.
+
+interface - opengl render functions, which ignore "set center and scale" functions. This is used to write your character HP at the low-left corner and stuff like that.
 
 clear - similar to init, executes every time before the screen stops. With inits this provides a simple tool to restart your game if you need it.
 
 dispose - executes once, when you call stop() on your screen.
 
-Inputs are handled similarly with the methods: key, keyOnPause, keyIgnorePause, leftMouse, rightMouse, mouseWheelUp, mouseWheelDown, onMouseMoved, onMouse Dragged. For example:
+Inputs are handled similarly with the methods: key, keyOnPause, keyIgnorePause, leftMouse, rightMouse, mouseWheelUp, mouseWheelDown, onMouseMoved, onMouseDragged. For example:
 
 key(KEY_UP, onKeyDown = println("Hello World!"))
