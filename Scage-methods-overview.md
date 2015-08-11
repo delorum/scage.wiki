@@ -46,6 +46,20 @@ clear - similar to init, executes every time before the screen stops. With inits
 
 dispose - executes once, when you call stop() on your screen.
 
-Inputs are handled similarly with the methods: key, keyOnPause, keyIgnorePause, leftMouse, rightMouse, mouseWheelUp, mouseWheelDown, onMouseMoved, onMouseDragged. For example:
+You can also add and remove all kinds of operations in runtime. Remove them using the removeOperation() method. Also you can remove operation inside the operation itself using the removeSelf() method.
 
-key(KEY_UP, onKeyDown = println("Hello World!"))
+Inputs are handled similarly with the methods: key, keyOnPause, keyIgnorePause, leftMouse, rightMouse, mouseWheelUp, mouseWheelDown, mouseMotion, leftMouseDrag, rightMouseDrag (there are also onPause/ignorePause variants). For example:
+
+key(KEY_W, onKeyDown = println("Hello World!"))
+
+Will print "Hello World!" to the stdout when you press the 'w' key.
+
+key(KEY_W, onKeyDown = println("Down!"), onKeyUp = println("Up!"))
+
+Will print "Down!" when you press the 'w' key and print "Up!" when you release it.
+
+key(KEY_W, 100, onKeyDown = println("Down!"), onKeyUp = println("Up!"))
+
+Will print "Down!" when you press the 'w' key and will continue to print it every 100 ms until you release it and then print "Up!".
+
+You can also remove and add controls in runtime. Remove them using delControl(), delControls(), delAllControls(), delAllControlsExcept() methods.
