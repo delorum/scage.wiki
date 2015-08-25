@@ -5,7 +5,7 @@ Below are example games and tech demos created with Scage. You can run any of th
 
 Simple tetris clone. Controls: arrow keys, spacetab - pause.
 
-[Source Code](http://code.google.com/p/scage/source/browse/trunk/tetris/src/main/scala/su/msk/dunno/tutorials/tetris/Tetris.scala) 
+[Source Code](https://github.com/dunnololda/scage-projects/blob/master/tetris/src/main/scala/su/msk/dunno/tutorials/tetris/Tetris.scala) 
 
 ![Tetris Screenshot](http://dl.dropbox.com/u/11297078/public_pics/tetris.png)
 
@@ -15,7 +15,7 @@ Simple tetris clone. Controls: arrow keys, spacetab - pause.
 
 The Snake clone. Controls: arrow keys.
 
-[Source Code](http://code.google.com/p/scage/source/browse/trunk/snake/src/main/scala/su/msk/dunno/scage/tutorials/snake/Snake.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/master/snake/src/main/scala/su/msk/dunno/scage/tutorials/snake/Snake.scala)
 
 ![Snake Screenshot](http://dl.dropbox.com/u/11297078/public_pics/snake.png)
 
@@ -25,7 +25,7 @@ The Snake clone. Controls: arrow keys.
 
 The physics demo. Bounce ball to blocks to make them disappear and bring you points. Controls: left and right arrow keys.
 
-[Source Code](http://code.google.com/p/scage/source/browse/#svn%2Ftrunk%2FScarcanoid%2Fsrc%2Fmain%2Fscala%2Fsu%2Fmsk%2Fdunno%2Fscar)
+[Source Code](https://github.com/dunnololda/scage-projects/tree/master/Scarcanoid/src/main/scala/su/msk/dunno/scar)
 
 ![Arcanoid Screenshot](http://dl.dropbox.com/u/11297078/public_pics/scaranoid.png)
 
@@ -35,7 +35,7 @@ The physics demo. Bounce ball to blocks to make them disappear and bring you poi
 
 The "Tracers"-framework example. Conway's Game of Life, the model of "glider gun". Press spacetab to start the process.
 
-[Source Code](http://code.google.com/p/scage/source/browse/trunk/life/src/main/scala/su/msk/dunno/scage/tutorials/life/Life.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/master/life/src/main/scala/su/msk/dunno/scage/tutorials/life/Life.scala)
 
 ![Life Screenshot](http://dl.dropbox.com/u/11297078/public_pics/life.png)
 
@@ -45,7 +45,7 @@ The "Tracers"-framework example. Conway's Game of Life, the model of "glider gun
 
 The physics and texture handling demo. Run and jump avoiding abysses and obstacles. Controls: Z to jump, X to destroy obstacle, down arrow key to fast land after high jump.
 
-[Source Code](http://code.google.com/p/scage/source/browse/trunk/uke/src/main/scala/su/msk/dunno/scage/uke/Uke.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/master/uke/src/main/scala/su/msk/dunno/scage/uke/Uke.scala)
 
 ![Uke Screenshot](http://dl.dropbox.com/u/11297078/public_pics/uke.png)
 
@@ -55,7 +55,7 @@ The physics and texture handling demo. Run and jump avoiding abysses and obstacl
 
 Some kind of a top-down shooter. Shoot down circles and avoid enemy bullets. Controls: WASD to move, left mouse button to shoot.
 
-[Source Code](http://code.google.com/p/scage/source/browse/#svn%2Ftrunk%2Frunnegun%2Fsrc%2Fmain%2Fscala%2Fsu%2Fmsk%2Fdunno%2Frunnegun)
+[Source Code](https://github.com/dunnololda/scage-projects/tree/master/runnegun/src/main/scala/su/msk/dunno/runnegun)
 
 ![Runnegun Screenshot](http://dl.dropbox.com/u/11297078/public_pics/runnegun.png)
 
