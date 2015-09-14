@@ -9,7 +9,7 @@ Simple tetris clone. Controls: arrow keys, spacetab - pause.
 
 ![Tetris Screenshot](http://dunnololda.github.io/pics/tetris.png)
 
-[Launch Demo](http://http://dunnololda.github.io/scageprojects/tetris/run.jnlp)
+[Launch Demo](http://dunnololda.github.io/scageprojects/tetris/run.jnlp)
 
 ###Snake
 
