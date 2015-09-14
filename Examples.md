@@ -7,9 +7,9 @@ Simple tetris clone. Controls: arrow keys, spacetab - pause.
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/tetris/src/main/scala/su/msk/dunno/tutorials/tetris/Tetris.scala) 
 
-![Tetris Screenshot](http://dl.dropbox.com/u/11297078/public_pics/tetris.png)
+![Tetris Screenshot](http://dunnololda.github.io/pics/tetris.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/tetris/run.jnlp)
+[Launch Demo](http://http://dunnololda.github.io/scageprojects/tetris/run.jnlp)
 
 ###Snake
 
