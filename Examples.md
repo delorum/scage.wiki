@@ -1,5 +1,18 @@
 
-Below are example games and tech demos created with Scage. You can run any of this games using the link "Launch Demo" in the footer of each game. Demos are in format of Java Webstart (jnlp launch files), so only Java is required to run them.
+Below are example games and tech demos created with Scage. Links to the source code are available. You can also run any of this games using the link "Launch Demo" in the footer of each game. Demos are in format of Java Webstart (jnlp launch files), so only Java (7 or 8) is required to run them.
+
+When first click "Launch Demo" on modern java versions you may get the error: "Application Blocked by Java Security". To avoid this you need to add the site to the exception list. 
+
+Type in console: javaws -viewer. This will open Java WebStart settings. Open the Security tab and below you can see "Exception Site List". Add to the list this site: "https://dunnololda.github.io" and try again.
+
+Then you will likely get "Security Warning" because of self-signed certificate. Although I use the self-signed one you can at least be sure it is me because the app will download to you over https from my github page. Certificate details:
+CN=github.com/dunnololda,
+OU=github.com/dunnololda,
+O=github.com/dunnololda,
+L=Moscow,
+ST=Russia,
+C=RU
+So, you can check the checkbox "I accept the risk..." and then click Run.
 
 ###Tetris
 
