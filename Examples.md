@@ -17,7 +17,7 @@ The Snake clone. Controls: arrow keys.
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/snake/src/main/scala/su/msk/dunno/scage/tutorials/snake/Snake.scala)
 
-![Snake Screenshot](https://dunnololda.github.io/scageprojects/pics/snake.png)
+![Snake Screenshot](https://dunnololda.github.io/pics/snake.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/snake/run.jnlp)
 
