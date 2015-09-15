@@ -7,9 +7,9 @@ Simple tetris clone. Controls: arrow keys, spacetab - pause.
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/tetris/src/main/scala/su/msk/dunno/tutorials/tetris/Tetris.scala) 
 
-![Tetris Screenshot](http://dunnololda.github.io/pics/tetris.png)
+![Tetris Screenshot](https://dunnololda.github.io/pics/tetris.png)
 
-[Launch Demo](http://dunnololda.github.io/scageprojects/tetris/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/tetris/run.jnlp)
 
 ###Snake
 
@@ -17,9 +17,9 @@ The Snake clone. Controls: arrow keys.
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/snake/src/main/scala/su/msk/dunno/scage/tutorials/snake/Snake.scala)
 
-![Snake Screenshot](http://dl.dropbox.com/u/11297078/public_pics/snake.png)
+![Snake Screenshot](https://dunnololda.github.io/scageprojects/pics/snake.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/snake/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/snake/run.jnlp)
 
 ###Arcanoid
 
