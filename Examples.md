@@ -40,9 +40,9 @@ The physics demo. Bounce ball to blocks to make them disappear and bring you poi
 
 [Source Code](https://github.com/dunnololda/scage-projects/tree/master/Scarcanoid/src/main/scala/su/msk/dunno/scar)
 
-![Arcanoid Screenshot](http://dl.dropbox.com/u/11297078/public_pics/scaranoid.png)
+![Arcanoid Screenshot](https://dunnololda.github.io/pics/scaranoid.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/scar/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/scarcanoid/run.jnlp)
 
 ###Life
 
