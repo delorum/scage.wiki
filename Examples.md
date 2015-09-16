@@ -52,7 +52,7 @@ The "Tracers"-framework example. Conway's Game of Life, the model of "glider gun
 
 ![Life Screenshot](https://dunnololda.github.io/pics/life.png)
 
-[Launch Demo](hhttps://dunnololda.github.io/scageprojects/life/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/life/run.jnlp)
 
 ###Uke
 
