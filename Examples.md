@@ -50,9 +50,9 @@ The "Tracers"-framework example. Conway's Game of Life, the model of "glider gun
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/life/src/main/scala/su/msk/dunno/scage/tutorials/life/Life.scala)
 
-![Life Screenshot](http://dl.dropbox.com/u/11297078/public_pics/life.png)
+![Life Screenshot](https://dunnololda.github.io/pics/life.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/life/run.jnlp)
+[Launch Demo](hhttps://dunnololda.github.io/scageprojects/life/run.jnlp)
 
 ###Uke
 
