@@ -62,7 +62,7 @@ The physics and texture handling demo. Run and jump avoiding abysses and obstacl
 
 ![Uke Screenshot](http://dl.dropbox.com/u/11297078/public_pics/uke.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/uke/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/uke/run.jnlp)
 
 ###Runnegun
 
@@ -72,7 +72,7 @@ Some kind of a top-down shooter. Shoot down circles and avoid enemy bullets. Con
 
 ![Runnegun Screenshot](http://dl.dropbox.com/u/11297078/public_pics/runnegun.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/runnegun/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/runnegun/run.jnlp)
 
 ###Jet Flight
 
@@ -80,9 +80,9 @@ The texture handling example. Control a plane against very simple AI bot. Fly wi
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/jetflight/JetFlight.scala)
 
-![JetFlight Screenshot](https://github.com/dunnololda/scage-projects/raw/master/jetflight/jetflight.png)
+![JetFlight Screenshot](https://dunnololda.github.io/pics/jetflight.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/jetflight/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/jetflight/run.jnlp)
 
 ###Net Flight: A Network Game Example
 
@@ -92,7 +92,7 @@ This is a modification of the game above to support multiple players to play on 
 
 [Client-side Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/netflight/NetFlightClient.scala)
 
-![NetFlight Client Screenshot](http://dl.dropbox.com/u/11297078/public_pics/netflight-client.png)
+![NetFlight Client Screenshot](https://dunnololda.github.io/pics/netflight-client.png)
 
 ###Blases
 
@@ -102,7 +102,7 @@ Shoot bubbles to reach the finish point. The game demonstrates i18n, resolution 
 
 ![Blases Screenshot](https://github.com/dunnololda/scage-projects/raw/master/blases/blases.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/blases/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/blases/run.jnlp)
 
 ###Pong
 
@@ -112,7 +112,7 @@ A very simple clone of Classic Pong (of its realization in [Nicol Examples](http
 
 ![Pong Screenshot](https://github.com/dunnololda/scage-projects/raw/master/pong/pong.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/pong/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/pong/run.jnlp)
 
 ###Space War
 
@@ -122,7 +122,7 @@ A game about conquering planets with starships to rule the entire universe!
 
 ![SpaceWar Screenshot](http://dl.dropbox.com/u/11297078/public_pics/spacewar2.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/spacewar/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/spacewar/run.jnlp)
 
 ### Stalingrad Defence
 
@@ -132,4 +132,4 @@ Very simple Tower Defence game. Place towers with the left mouse button and dele
 
 ![Stalingrad Defence Screenshot](http://dl.dropbox.com/u/11297078/public_pics/td2.png)
 
-[Launch Demo](http://fzeulf.netris.ru/bor/td/run.jnlp)
+[Launch Demo](https://dunnololda.github.io/scageprojects/td/run.jnlp)
