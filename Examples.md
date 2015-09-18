@@ -70,7 +70,7 @@ Some kind of a top-down shooter. Shoot down circles and avoid enemy bullets. Con
 
 [Source Code](https://github.com/dunnololda/scage-projects/tree/master/runnegun/src/main/scala/su/msk/dunno/runnegun)
 
-![Runnegun Screenshot](http://dl.dropbox.com/u/11297078/public_pics/runnegun.png)
+![Runnegun Screenshot](https://dunnololda.github.io/pics/runnegun.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/runnegun/run.jnlp)
 
