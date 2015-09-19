@@ -60,7 +60,7 @@ The physics and texture handling demo. Run and jump avoiding abysses and obstacl
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/uke/src/main/scala/su/msk/dunno/scage/uke/Uke.scala)
 
-![Uke Screenshot](https://dunnololda.github.io.pics/uke.png)
+![Uke Screenshot](https://dunnololda.github.io/pics/uke.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/uke/run.jnlp)
 
