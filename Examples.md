@@ -110,7 +110,7 @@ A very simple clone of Classic Pong (of its realization in [Nicol Examples](http
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/pong/src/main/scala/net/scage/projects/pong/Pong.scala)
 
-![Pong Screenshot](https://github.com/dunnololda/scage-projects/raw/master/pong/pong.png)
+![Pong Screenshot](https://dunnololda.github.io/pics/pong.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/pong/run.jnlp)
 
@@ -120,7 +120,7 @@ A game about conquering planets with starships to rule the entire universe!
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/spacewar/src/main/scala/net/scageprojects/spacewar/SpaceWar.scala)
 
-![SpaceWar Screenshot](http://dl.dropbox.com/u/11297078/public_pics/spacewar2.png)
+![SpaceWar Screenshot](https://dunnololda.github.io/pics/spacewar2.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/spacewar/run.jnlp)
 
@@ -130,6 +130,6 @@ Very simple Tower Defence game. Place towers with the left mouse button and dele
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/master/td/src/main/scala/net/scageprojects/td/stalingrad/StalingradDefence.scala)
 
-![Stalingrad Defence Screenshot](http://dl.dropbox.com/u/11297078/public_pics/td2.png)
+![Stalingrad Defence Screenshot](https://dunnololda.github.io/pics/td2.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/td/run.jnlp)
