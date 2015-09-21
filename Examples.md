@@ -100,7 +100,7 @@ Shoot bubbles to reach the finish point. The game demonstrates i18n, resolution 
 
 [Source Code](https://github.com/dunnololda/scage-projects/tree/master/blases)
 
-![Blases Screenshot](https://github.com/dunnololda/scage-projects/raw/master/blases/blases.png)
+![Blases Screenshot](https://dunnololda.github.io/pics/blases.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/blases/run.jnlp)
 
