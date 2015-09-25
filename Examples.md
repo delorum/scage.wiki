@@ -20,7 +20,7 @@ Common controls across all games are: F2 to start a new game, ctrl-Q to exit, P 
 
 Simple tetris clone. Controls: arrow keys, spacetab - pause, ctrl-Q - exit.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/tetris/src/main/scala/su/msk/dunno/tutorials/tetris/Tetris.scala) 
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/tetris/src/main/scala/com/github/dunnololda/scageprojects/tetris/Tetris.scala) 
 
 ![Tetris Screenshot](https://dunnololda.github.io/pics/tetris.png)
 
@@ -30,7 +30,7 @@ Simple tetris clone. Controls: arrow keys, spacetab - pause, ctrl-Q - exit.
 
 The Snake clone. Controls: arrow keys, ctrl-Q - exit.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/snake/src/main/scala/su/msk/dunno/scage/tutorials/snake/Snake.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/snake/src/main/scala/com/github/dunnololda/scageprojects/snake/Snake.scala)
 
 ![Snake Screenshot](https://dunnololda.github.io/pics/snake.png)
 
@@ -40,7 +40,7 @@ The Snake clone. Controls: arrow keys, ctrl-Q - exit.
 
 The physics demo. Bounce ball to blocks to make them disappear and bring you points. Controls: left and right arrow keys. Ctrl-Q - exit
 
-[Source Code](https://github.com/dunnololda/scage-projects/tree/master/Scarcanoid/src/main/scala/su/msk/dunno/scar)
+[Source Code](https://github.com/dunnololda/scage-projects/tree/using_scage_11.4/scarcanoid/src/main/scala/com/github/dunnololda/scageprojects/scarcanoid)
 
 ![Arcanoid Screenshot](https://dunnololda.github.io/pics/scaranoid.png)
 
@@ -50,7 +50,7 @@ The physics demo. Bounce ball to blocks to make them disappear and bring you poi
 
 The "Tracers"-framework example. Conway's Game of Life, the model of "glider gun". Press spacetab to start the process. Press space again to pause it. You can place new cells with left mouse button and delete them with right mouse button. Ctrl-Q to exit.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/life/src/main/scala/su/msk/dunno/scage/tutorials/life/Life.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/life/src/main/scala/com/github/dunnololda/scageprojects/life/Life.scala)
 
 ![Life Screenshot](https://dunnololda.github.io/pics/life.png)
 
@@ -60,7 +60,7 @@ The "Tracers"-framework example. Conway's Game of Life, the model of "glider gun
 
 The physics, texture handling and sound demo. Run and jump avoiding abysses and obstacles. Controls: Z to jump, X to rush forward and destroy obstacle, down arrow key to fast land after high jump, F2 to restart, P to pause, ctrl-Q to exit. The game is somewaht similar to the famouse Unicorn Attack.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/uke/src/main/scala/su/msk/dunno/scage/uke/Uke.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/uke/src/main/scala/com/github/dunnololda/scageprojects/uke/Uke.scala)
 
 ![Uke Screenshot](https://dunnololda.github.io/pics/uke.png)
 
@@ -70,7 +70,7 @@ The physics, texture handling and sound demo. Run and jump avoiding abysses and 
 
 Some kind of a top-down shooter. Shoot down circles and avoid enemy bullets. Controls: WASD to move, left mouse button to shoot, ctrl-Q to exit
 
-[Source Code](https://github.com/dunnololda/scage-projects/tree/master/runnegun/src/main/scala/su/msk/dunno/runnegun)
+[Source Code](https://github.com/dunnololda/scage-projects/tree/using_scage_11.4/runnegun/src/main/scala/com/github/dunnololda/scageprojects/runnegun)
 
 ![Runnegun Screenshot](https://dunnololda.github.io/pics/runnegun.png)
 
@@ -80,7 +80,7 @@ Some kind of a top-down shooter. Shoot down circles and avoid enemy bullets. Con
 
 The texture handling example. Control a plane against very simple AI bot. Fly with left and right arrows, speed-up with up-arrow, shoot missiles with left control.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/jetflight/JetFlight.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/jetflight/src/main/scala/com/github/dunnololda/scageprojects/jetflight/offline/JetFlight.scala)
 
 ![JetFlight Screenshot](https://dunnololda.github.io/pics/jetflight.png)
 
@@ -90,17 +90,17 @@ The texture handling example. Control a plane against very simple AI bot. Fly wi
 
 This is a modification of the game above to support multiple players to play on one server. Players can control their planes with right and left arrow keys and shoot with left ctrl key. There are health bars on the field which increase player's health when player grab them. When player dies he respawns in a random position.
 
-[Server-side Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/netflight/NetFlight.scala)
-
-[Client-side Code](https://github.com/dunnololda/scage-projects/blob/master/jetflight/src/main/scala/net/scage/tutorial/netflight/NetFlightClient.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/tree/using_scage_11.4/jetflight/src/main/scala/com/github/dunnololda/scageprojects/jetflight/online)
 
 ![NetFlight Client Screenshot](https://dunnololda.github.io/pics/netflight-client.png)
+
+One can clone the project and compile and run the server to test it.
 
 ###Blases
 
 Shoot bubbles using left mouse to reach the finish point. The game demonstrates i18n, resolution changing, one way to create game interfaces and some other things. Other controls: right mouse to pop bubble, spacetab to stop it, ESC to pause and open menu.
 
-[Source Code](https://github.com/dunnololda/scage-projects/tree/master/blases)
+[Source Code](https://github.com/dunnololda/scage-projects/tree/using_scage_11.4/blases/src/main/scala/com/github/dunnololda/scageprojects/blases)
 
 ![Blases Screenshot](https://dunnololda.github.io/pics/blases.png)
 
@@ -110,7 +110,7 @@ Shoot bubbles using left mouse to reach the finish point. The game demonstrates 
 
 A very simple clone of Classic Pong (of its realization in [Nicol Examples](https://github.com/philcali/Nicol-examples/tree/master/pong) actually). The game demonstrates how to handle mouse moving. Control paddles with mouse. The ball speed is slightly increased as you bounce it from the paddles. Ctrl-Q to exit.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/pong/src/main/scala/net/scage/projects/pong/Pong.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/pong/src/main/scala/com/github/dunnololda/scageprojects/pong/Pong.scala)
 
 ![Pong Screenshot](https://dunnololda.github.io/pics/pong.png)
 
@@ -120,7 +120,7 @@ A very simple clone of Classic Pong (of its realization in [Nicol Examples](http
 
 A game about conquering planets with starships to rule the entire universe! All like that. It is also a clone of the very famous game. Select planet with left mouse button, then click on another planet which has a route with the first - this will send all ships from the first planet. If you click on the target planet with the right mouse button, fleets sending will become permanent (every five seconds). The goal is to conquer all planets and win against ai (sometimes this is really difficult). Ctrl-Q to exit, F2 to start a new game.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/spacewar/src/main/scala/net/scageprojects/spacewar/SpaceWar.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/spacewar/src/main/scala/com/github/dunnololda/scageprojects/spacewar/SpaceWar.scala)
 
 ![SpaceWar Screenshot](https://dunnololda.github.io/pics/spacewar2.png)
 
@@ -130,7 +130,7 @@ A game about conquering planets with starships to rule the entire universe! All 
 
 A very simple Tower Defence game. Place towers with the left mouse button. Enemies are going from the top to the bottom and they use a pathfinding algorithm to avoid towers (so this is the pathfinding demo)! Ctrl-Q to exit.
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/master/td/src/main/scala/net/scageprojects/td/stalingrad/StalingradDefence.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/td/src/main/scala/com/github/dunnololda/scageprojects/td/stalingrad/StalingradDefence.scala)
 
 ![Stalingrad Defence Screenshot](https://dunnololda.github.io/pics/td2.png)
 
@@ -140,6 +140,8 @@ A very simple Tower Defence game. Place towers with the left mouse button. Enemi
 
 Adaptation of the dangerous game from the Tron movie. You control one bike which is moving with constant speed on the limited area. There is a trace behind your bike which behaves like a wall. If you cross it you are dead. There are three other bikes which controlled by ai. Your task is to make them all crash into your or other traces or the external walls of the area. Control your bike with left and right arrows. F2 to start new game, ctrl-Q to exit.
 
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/lightcycles/src/main/scala/com/github/dunnololda/scageprojects/lightcycles/LightCyclesOffline.scala)
+
 ![Lightcycles Screenshot](https://dunnololda.github.io/pics/lightcycles.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/lightcycles/run.jnlp)
@@ -148,6 +150,8 @@ Adaptation of the dangerous game from the Tron movie. You control one bike which
 
 Very funny game (at least for me) which is surprisingly not a clone of any game (as I know). This demo was born from my curiosity about how difficult to write a program to control an elevator of a building. So you control three elevators of a multistorey building and your task is to take the residents from the floors and deliver them to the other floors they want to go. And do it as fast as possible. There is a demo mode in which ai demonstrates how he do it with five elevators. Select the floor to go with left mouse button.
 
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/liftdriver/src/main/scala/com/github/dunnololda/scageprojects/liftdriver/LiftDriver.scala)
+
 ![Lift Driver Screenshot](https://dunnololda.github.io/pics/liftdriver.png)
 
 [Launch Demo](https://dunnololda.github.io/scageprojects/liftdriver/run.jnlp)
@@ -155,6 +159,8 @@ Very funny game (at least for me) which is surprisingly not a clone of any game 
 ### Rubic
 
 A top-down 2d projection of the rubic cube. You can rotate the whole cube with arrow keys. Move its planes with the corresponding keys which are shown near them. Also there are predefined moving combinations on the number keys 0-9.
+
+[Source Code](https://github.com/dunnololda/scage-projects/tree/using_scage_11.4/rubic/src/main/scala/com/github/dunnololda/scageprojects/rubic)
 
 ![Rubic Screenshot](https://dunnololda.github.io/pics/rubic.png)
 
