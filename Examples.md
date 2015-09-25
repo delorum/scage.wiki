@@ -14,11 +14,13 @@ ST=Russia,
 C=RU
 So, you can check the checkbox "I accept the risk..." and then click Run.
 
+Most of the demos are clones of some popular small games. But I also improved them a little in a way to make them less difficult and more entertaining. It is a very exiciting feeling when you control the whole game and can make any improvements that comfort you. This is one of the goals Scage was developed for.
+
 Common controls across all games are: F2 to start a new game, ctrl-Q to exit, P or space to pause. Also left and right mouse buttons are in use, arrow keys, left and right controls.
 
 ###Tetris
 
-Simple tetris clone. Controls: arrow keys, spacetab - pause, ctrl-Q - exit.
+Simple tetris clone. Controls: arrow keys (left-right - move an element, up - rotate it, down - move down faster), spacetab - pause, ctrl-Q - exit. Also there is the 'L' key. Try it :)
 
 [Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/tetris/src/main/scala/com/github/dunnololda/scageprojects/tetris/Tetris.scala) 
 
