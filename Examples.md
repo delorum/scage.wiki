@@ -172,7 +172,7 @@ A top-down 2d projection of the rubic cube. You can rotate the whole cube with a
 
 A simple sliding block puzzle where you need to slide numbered tiles to combine them and create the number as big as possible. The clone of the game https://en.wikipedia.org/wiki/2048_(video_game). Slide tiles with arow keys, new game: F2, exit: ctrl-Q. 
 
-[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/rubic/src/main/scala/com/github/dunnololda/scageprojects/game2048/Main2048.scala)
+[Source Code](https://github.com/dunnololda/scage-projects/blob/using_scage_11.4/game2048/src/main/scala/com/github/dunnololda/scageprojects/game2048/Main2048.scala)
 
 ![2048 Screenshot](https://dunnololda.github.io/pics/game2048.png)
 
